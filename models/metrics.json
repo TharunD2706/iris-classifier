@@ -1,0 +1,21 @@
+{
+  "best_model": "K-Nearest Neighbors",
+  "results": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.9583,
+      "test_accuracy": 0.9333
+    },
+    "K-Nearest Neighbors": {
+      "cv_accuracy": 0.9667,
+      "test_accuracy": 0.9333
+    },
+    "SVM (RBF)": {
+      "cv_accuracy": 0.9667,
+      "test_accuracy": 0.9667
+    },
+    "Random Forest": {
+      "cv_accuracy": 0.95,
+      "test_accuracy": 0.9
+    }
+  }
+}
