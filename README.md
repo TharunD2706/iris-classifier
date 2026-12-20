@@ -34,7 +34,7 @@ iris-classifier/
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/iris-classifier.git
+git clone https://github.com/TharunD2706/iris-classifier.git
 cd iris-classifier
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
